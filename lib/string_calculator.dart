@@ -11,7 +11,13 @@ class StringCalculator {
     if (numbers.startsWith('//')) {
       final newlineIndex = numbers.indexOf('\n');
       if (newlineIndex != -1) {
-        delimiter = numbers.substring(2, newlineIndex);
+        final delimiterPart = numbers.substring(2, newlineIndex);
+        // Check if delimiter is wrapped in brackets (e.g., [***])
+        if (delimiterPart.startsWith('[') && delimiterPart.endsWith(']')) {
+          delimiter = delimiterPart.substring(1, delimiterPart.length - 1);
+        } else {
+          delimiter = delimiterPart;
+        }
         numbersToProcess = numbers.substring(newlineIndex + 1);
       }
     }
