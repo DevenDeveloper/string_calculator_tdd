@@ -4,7 +4,7 @@ class StringCalculator {
       return 0;
     }
     
-    String delimiter = ',';
+    List<String> delimiters = [','];
     String numbersToProcess = numbers;
     
     // Check for custom delimiter
@@ -12,20 +12,28 @@ class StringCalculator {
       final newlineIndex = numbers.indexOf('\n');
       if (newlineIndex != -1) {
         final delimiterPart = numbers.substring(2, newlineIndex);
-        // Check if delimiter is wrapped in brackets (e.g., [***])
-        if (delimiterPart.startsWith('[') && delimiterPart.endsWith(']')) {
-          delimiter = delimiterPart.substring(1, delimiterPart.length - 1);
+        // Check if delimiter is wrapped in brackets (e.g., [***] or [*][%])
+        if (delimiterPart.startsWith('[')) {
+          // Extract all delimiters from brackets
+          delimiters = [];
+          final regex = RegExp(r'\[([^\]]+)\]');
+          final matches = regex.allMatches(delimiterPart);
+          for (final match in matches) {
+            delimiters.add(match.group(1)!);
+          }
         } else {
-          delimiter = delimiterPart;
+          delimiters = [delimiterPart];
         }
         numbersToProcess = numbers.substring(newlineIndex + 1);
       }
     }
     
-    // Replace newline with delimiter for consistent splitting
-    numbersToProcess = numbersToProcess.replaceAll('\n', delimiter);
+    // Replace newline with comma for consistent splitting
+    numbersToProcess = numbersToProcess.replaceAll('\n', ',');
     
-    final parts = numbersToProcess.split(delimiter);
+    // Create regex pattern that matches any of the delimiters
+    final delimiterPattern = delimiters.map((d) => RegExp.escape(d)).join('|');
+    final parts = numbersToProcess.split(RegExp(delimiterPattern));
     final negatives = <int>[];
     int sum = 0;
     
