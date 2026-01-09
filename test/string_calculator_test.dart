@@ -20,5 +20,10 @@ void main() {
     test('should return sum of two numbers separated by comma', () {
       expect(calculator.add('1,2'), 3);
     });
+
+    test('should handle unknown amount of numbers', () {
+      expect(calculator.add('1,2,3'), 6);
+      expect(calculator.add('1,2,3,4,5'), 15);
+    });
   });
 }
