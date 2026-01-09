@@ -20,12 +20,24 @@ class StringCalculator {
     numbersToProcess = numbersToProcess.replaceAll('\n', delimiter);
     
     final parts = numbersToProcess.split(delimiter);
+    final negatives = <int>[];
     int sum = 0;
+    
     for (final part in parts) {
       if (part.isNotEmpty) {
-        sum += int.parse(part);
+        final num = int.parse(part);
+        if (num < 0) {
+          negatives.add(num);
+        } else {
+          sum += num;
+        }
       }
     }
+    
+    if (negatives.isNotEmpty) {
+      throw Exception('negatives not allowed: ${negatives.join(', ')}');
+    }
+    
     return sum;
   }
 }
