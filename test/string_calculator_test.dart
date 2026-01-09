@@ -34,5 +34,21 @@ void main() {
       expect(calculator.add('//;\n1;2'), 3);
       expect(calculator.add('//|\n1|2|3'), 6);
     });
+
+    test('should throw exception for negative numbers', () {
+      expect(() => calculator.add('-1'), throwsA(isA<Exception>()));
+      expect(() => calculator.add('1,-2'), throwsA(isA<Exception>()));
+    });
+
+    test('should show all negative numbers in exception message', () {
+      try {
+        calculator.add('1,-2,-3');
+        fail('Expected exception to be thrown');
+      } catch (e) {
+        expect(e.toString(), contains('negatives not allowed'));
+        expect(e.toString(), contains('-2'));
+        expect(e.toString(), contains('-3'));
+      }
+    });
   });
 }
