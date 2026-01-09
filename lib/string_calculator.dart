@@ -4,7 +4,7 @@ class StringCalculator {
       return 0;
     }
     
-    List<String> delimiters = [','];
+    List<String> delimiters = [',', '\n'];
     String numbersToProcess = numbers;
     
     // Check for custom delimiter
@@ -27,9 +27,6 @@ class StringCalculator {
         numbersToProcess = numbers.substring(newlineIndex + 1);
       }
     }
-    
-    // Replace newline with comma for consistent splitting
-    numbersToProcess = numbersToProcess.replaceAll('\n', ',');
     
     // Create regex pattern that matches any of the delimiters
     final delimiterPattern = delimiters.map((d) => RegExp.escape(d)).join('|');
