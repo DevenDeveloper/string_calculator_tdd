@@ -28,7 +28,7 @@ class StringCalculator {
         final num = int.parse(part);
         if (num < 0) {
           negatives.add(num);
-        } else {
+        } else if (num <= 1000) {
           sum += num;
         }
       }
