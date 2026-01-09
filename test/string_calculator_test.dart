@@ -50,5 +50,10 @@ void main() {
         expect(e.toString(), contains('-3'));
       }
     });
+
+    test('should ignore numbers bigger than 1000', () {
+      expect(calculator.add('2,1001'), 2);
+      expect(calculator.add('1,2,1000,1001'), 1003);
+    });
   });
 }
