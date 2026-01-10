@@ -12,77 +12,95 @@ This project implements the String Calculator kata following strict TDD principl
 
 ## Screenshots
 
-> **Note:** Place your screenshot images in the `screenshots/` directory with the filenames referenced below. The screenshots should capture the TDD process showing RED-GREEN-REFACTOR cycles and test results.
+This section contains screenshots documenting the complete TDD development process, showing RED-GREEN-REFACTOR cycles and test results.
 
-### TDD Development Process
+### GitHub Repository View
 
-#### Step 1: Initial Setup - Empty String Returns 0
-![Step 1: Empty String Test](screenshots/step1-empty-string.png)
-*Initial test for empty string returning 0 - First failing test (RED) then implementation (GREEN)*
+#### README on GitHub
+![GitHub README View](screenshots/github-readme-view.png)
+*GitHub repository showing the README file with TDD documentation*
+
+### Initial TDD Steps (RED-GREEN Cycles)
+
+#### Step 1: Empty String Test - Passing
+![Step 1: Empty String](screenshots/step1-empty-string-passing.png)
+*Initial test for empty string - First test passing (GREEN state)*
 
 #### Step 2: Single Number Input
-![Step 2: Single Number Test](screenshots/step2-single-number.png)
-*Test for single number input - Shows the RED-GREEN cycle*
+![Step 2: Single Number](screenshots/step2-single-number.png)
+*Test for single number input showing passing state*
 
-#### Step 3: Two Numbers Separated by Comma
-![Step 3: Two Numbers Test](screenshots/step3-two-numbers.png)
-*Test failure showing FormatException, then successful implementation*
+#### Step 3: Two Numbers Test - Failing (RED)
+![Step 3: Two Numbers - RED State](screenshots/step3-two-numbers-red.png)
+*Test failure showing FormatException when trying to parse "1,2" - RED state*
 
-#### Step 4: Unknown Amount of Numbers
-![Step 4: Multiple Numbers Test](screenshots/step4-multiple-numbers.png)
+#### Step 3: Two Numbers Test - Passing (GREEN)
+![Step 3: Two Numbers - GREEN State](screenshots/step3-two-numbers-green.png)
+*After implementation, test passes - GREEN state showing "All tests passed!"*
+
+#### Step 4: Multiple Numbers Test
+![Step 4: Multiple Numbers](screenshots/step4-multiple-numbers.png)
 *Test for handling unknown amount of numbers - Already working from previous implementation*
 
-#### Step 5: Newlines Between Numbers
-![Step 5: Newlines Handling](screenshots/step5-newlines.png)
-*Implementation of newline delimiter support*
+### Advanced Features Implementation
 
-#### Step 6: Custom Delimiters
-![Step 6: Custom Delimiters](screenshots/step6-custom-delimiters.png)
-*Support for custom delimiters like `//;\n1;2`*
+#### Step 7: Negative Numbers Test - Failing (RED)
+![Step 7: Negative Numbers - RED State](screenshots/step7-negative-numbers-red.png)
+*Test failure for negative number exception handling - RED state showing test expects exception*
 
-#### Step 7: Negative Number Exception Handling
-![Step 7: Negative Numbers](screenshots/step7-negative-numbers.png)
-*Test showing exception handling for negative numbers with detailed error messages*
+#### Step 7: Negative Numbers - Test Details
+![Step 7: Negative Numbers Test Details](screenshots/step7-negative-numbers-test-details.png)
+*Detailed view of negative number test showing expected exception message validation*
 
-#### Step 8: Ignore Numbers > 1000
-![Step 8: Numbers > 1000](screenshots/step8-ignore-large-numbers.png)
-*Implementation to ignore numbers bigger than 1000*
+#### Step 7: Negative Numbers - Passing (GREEN)
+![Step 7: Negative Numbers - GREEN State](screenshots/step7-negative-numbers-green.png)
+*All tests passing after implementing negative number exception handling - GREEN state*
 
-#### Step 9: Delimiters of Any Length
-![Step 9: Long Delimiters](screenshots/step9-long-delimiters.png)
-*Support for delimiters of any length like `//[***]\n1***2***3`*
+### IDE Views and Development Environment
 
-#### Step 10: Multiple Delimiters
-![Step 10: Multiple Delimiters](screenshots/step10-multiple-delimiters.png)
-*Support for multiple delimiters like `//[*][%]\n1*2%3`*
+#### Android Studio - Test File View
+![Test File in IDE](screenshots/ide-test-file-view.png)
+*Android Studio showing the complete test file with all test cases*
 
-#### Step 11: Multiple Long Delimiters
-![Step 11: Multiple Long Delimiters](screenshots/step11-multiple-long-delimiters.png)
-*Final implementation supporting multiple delimiters with length > 1 char*
+#### Android Studio - Initial Tests (First 3 Steps)
+![Initial Tests in IDE](screenshots/ide-initial-tests.png)
+*IDE view showing the first three test cases: empty string, single number, and two numbers*
 
-### Test Results
+#### Android Studio - Test File with Multiple Tests
+![Test File Multiple Tests](screenshots/ide-test-file-multiple.png)
+*Test file showing progression through multiple test cases including newlines, delimiters, and negative numbers*
 
-#### All Tests Passing
-![All Tests Passing](screenshots/all-tests-passing.png)
-*Final test run showing all 12 tests passing*
+#### Android Studio - Code Implementation View
+![Code Implementation](screenshots/ide-code-implementation.png)
+*StringCalculator implementation showing the add method handling various delimiter scenarios*
 
-#### Git Commit History
-![Git History](screenshots/git-commit-history.png)
-*Git commit history showing the TDD evolution with RED-GREEN-REFACTOR cycles*
+#### Android Studio - Project Structure
+![Project Structure](screenshots/ide-project-structure.png)
+*Android Studio project explorer showing lib and test directories with key files*
 
-### IDE Views
+### Terminal Outputs - Test Results
 
-#### Project Structure
-![Project Structure](screenshots/project-structure.png)
-*Android Studio project structure showing test and implementation files*
+#### Terminal - All Tests Passing (Early Stage)
+![Terminal - Early Tests Passing](screenshots/terminal-early-tests-passing.png)
+*Terminal output showing initial tests passing: "00:00 +3: All tests passed!"*
 
-#### Code Implementation
-![String Calculator Implementation](screenshots/string-calculator-implementation.png)
-*Final implementation of the StringCalculator class*
+#### Terminal - Test Failure (RED State)
+![Terminal - Test Failure RED](screenshots/terminal-test-failure-red.png)
+*Terminal showing test failure with FormatException - RED state in TDD cycle*
 
-#### Test File
-![Test File](screenshots/test-file.png)
-*Complete test suite showing all test cases*
+#### Terminal - All Tests Passing (Final)
+![Terminal - All Tests Passing Final](screenshots/terminal-all-tests-passing-final.png)
+*Final terminal output showing all 12 tests passing - Complete GREEN state*
+
+#### Terminal - Git Commit History
+![Terminal - Git Commits](screenshots/terminal-git-commits.png)
+*Terminal showing git commit history with TDD step-by-step commits*
+
+### Complete Test Suite
+
+#### Test File - Complete Implementation
+![Complete Test Suite](screenshots/test-file-complete.png)
+*Complete test file showing all 12 test cases covering all requirements of the String Calculator Kata*
 
 ## Features Implemented
 
