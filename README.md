@@ -35,8 +35,7 @@ This section contains screenshots documenting the complete TDD development proce
 *Test failure showing FormatException when trying to parse "1,2" - RED state*
 
 #### Step 3: Two Numbers Test - Passing (GREEN)
-![Step 3: Two Numbers - GREEN State](screenshots/step3-two-numbers-green.png)
-*After implementation, test passes - GREEN state showing "All tests passed!"*
+*After implementation, test passes - GREEN state showing "All tests passed!" (See terminal-early-tests-passing.png below)*
 
 #### Step 4: Multiple Numbers Test
 ![Step 4: Multiple Numbers](screenshots/step4-multiple-numbers.png)
@@ -53,8 +52,7 @@ This section contains screenshots documenting the complete TDD development proce
 *Detailed view of negative number test showing expected exception message validation*
 
 #### Step 7: Negative Numbers - Passing (GREEN)
-![Step 7: Negative Numbers - GREEN State](screenshots/step7-negative-numbers-green.png)
-*All tests passing after implementing negative number exception handling - GREEN state*
+*All tests passing after implementing negative number exception handling - GREEN state (See terminal-all-tests-passing-final.png below)*
 
 ### IDE Views and Development Environment
 
@@ -74,9 +72,6 @@ This section contains screenshots documenting the complete TDD development proce
 ![Code Implementation](screenshots/ide-code-implementation.png)
 *StringCalculator implementation showing the add method handling various delimiter scenarios*
 
-#### Android Studio - Project Structure
-![Project Structure](screenshots/ide-project-structure.png)
-*Android Studio project explorer showing lib and test directories with key files*
 
 ### Terminal Outputs - Test Results
 
@@ -85,8 +80,7 @@ This section contains screenshots documenting the complete TDD development proce
 *Terminal output showing initial tests passing: "00:00 +3: All tests passed!"*
 
 #### Terminal - Test Failure (RED State)
-![Terminal - Test Failure RED](screenshots/terminal-test-failure-red.png)
-*Terminal showing test failure with FormatException - RED state in TDD cycle*
+*Terminal showing test failure with FormatException - RED state in TDD cycle (See step3-two-numbers-red.png above)*
 
 #### Terminal - All Tests Passing (Final)
 ![Terminal - All Tests Passing Final](screenshots/terminal-all-tests-passing-final.png)
@@ -96,11 +90,6 @@ This section contains screenshots documenting the complete TDD development proce
 ![Terminal - Git Commits](screenshots/terminal-git-commits.png)
 *Terminal showing git commit history with TDD step-by-step commits*
 
-### Complete Test Suite
-
-#### Test File - Complete Implementation
-![Complete Test Suite](screenshots/test-file-complete.png)
-*Complete test file showing all 12 test cases covering all requirements of the String Calculator Kata*
 
 ## Features Implemented
 
