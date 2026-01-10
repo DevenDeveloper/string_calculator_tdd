@@ -86,10 +86,6 @@ This section contains screenshots documenting the complete TDD development proce
 ![Terminal - All Tests Passing Final](screenshots/terminal-all-tests-passing-final.png)
 *Final terminal output showing all 12 tests passing - Complete GREEN state*
 
-#### Terminal - Git Commit History
-![Terminal - Git Commits](screenshots/terminal-git-commits.png)
-*Terminal showing git commit history with TDD step-by-step commits*
-
 
 ## Features Implemented
 
