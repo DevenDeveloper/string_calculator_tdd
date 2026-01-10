@@ -10,6 +10,80 @@ This project implements the String Calculator kata following strict TDD principl
 3. **REFACTOR**: Improve the code while keeping tests green
 4. **COMMIT**: Commit the changes to show the evolution
 
+## Screenshots
+
+> **Note:** Place your screenshot images in the `screenshots/` directory with the filenames referenced below. The screenshots should capture the TDD process showing RED-GREEN-REFACTOR cycles and test results.
+
+### TDD Development Process
+
+#### Step 1: Initial Setup - Empty String Returns 0
+![Step 1: Empty String Test](screenshots/step1-empty-string.png)
+*Initial test for empty string returning 0 - First failing test (RED) then implementation (GREEN)*
+
+#### Step 2: Single Number Input
+![Step 2: Single Number Test](screenshots/step2-single-number.png)
+*Test for single number input - Shows the RED-GREEN cycle*
+
+#### Step 3: Two Numbers Separated by Comma
+![Step 3: Two Numbers Test](screenshots/step3-two-numbers.png)
+*Test failure showing FormatException, then successful implementation*
+
+#### Step 4: Unknown Amount of Numbers
+![Step 4: Multiple Numbers Test](screenshots/step4-multiple-numbers.png)
+*Test for handling unknown amount of numbers - Already working from previous implementation*
+
+#### Step 5: Newlines Between Numbers
+![Step 5: Newlines Handling](screenshots/step5-newlines.png)
+*Implementation of newline delimiter support*
+
+#### Step 6: Custom Delimiters
+![Step 6: Custom Delimiters](screenshots/step6-custom-delimiters.png)
+*Support for custom delimiters like `//;\n1;2`*
+
+#### Step 7: Negative Number Exception Handling
+![Step 7: Negative Numbers](screenshots/step7-negative-numbers.png)
+*Test showing exception handling for negative numbers with detailed error messages*
+
+#### Step 8: Ignore Numbers > 1000
+![Step 8: Numbers > 1000](screenshots/step8-ignore-large-numbers.png)
+*Implementation to ignore numbers bigger than 1000*
+
+#### Step 9: Delimiters of Any Length
+![Step 9: Long Delimiters](screenshots/step9-long-delimiters.png)
+*Support for delimiters of any length like `//[***]\n1***2***3`*
+
+#### Step 10: Multiple Delimiters
+![Step 10: Multiple Delimiters](screenshots/step10-multiple-delimiters.png)
+*Support for multiple delimiters like `//[*][%]\n1*2%3`*
+
+#### Step 11: Multiple Long Delimiters
+![Step 11: Multiple Long Delimiters](screenshots/step11-multiple-long-delimiters.png)
+*Final implementation supporting multiple delimiters with length > 1 char*
+
+### Test Results
+
+#### All Tests Passing
+![All Tests Passing](screenshots/all-tests-passing.png)
+*Final test run showing all 12 tests passing*
+
+#### Git Commit History
+![Git History](screenshots/git-commit-history.png)
+*Git commit history showing the TDD evolution with RED-GREEN-REFACTOR cycles*
+
+### IDE Views
+
+#### Project Structure
+![Project Structure](screenshots/project-structure.png)
+*Android Studio project structure showing test and implementation files*
+
+#### Code Implementation
+![String Calculator Implementation](screenshots/string-calculator-implementation.png)
+*Final implementation of the StringCalculator class*
+
+#### Test File
+![Test File](screenshots/test-file.png)
+*Complete test suite showing all test cases*
+
 ## Features Implemented
 
 1. ✅ Empty string returns 0
